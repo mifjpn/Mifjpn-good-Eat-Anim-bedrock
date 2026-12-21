@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "eat3d_potato",
+    "metalness_emissive_roughness": "eat3d_potato_mer",
+    "normal": "eat3d_potato_normal"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mifjpn Pocket 3D Eating & Sipping Anim (Bedrock)",
+    "description": "Pocket/ARM-Friendly 3-Stage Bite Disappearance, Tilting Liquid Drain & Humanoid Chewing Kinetics for Bedrock 26.0+",
+    "uuid": "d62b01f7-d9b7-5172-a2d8-9bf1fd36c2a4",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "c1d3fe1a-c444-59ce-858e-a2e252c0ee76",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "capabilities": [
+    "pbr"
+  ]
+}

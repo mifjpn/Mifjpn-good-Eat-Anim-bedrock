@@ -1,0 +1,152 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.mifjpn.eat_bite_round",
+        "texture_width": 32,
+        "texture_height": 32,
+        "visible_bounds_width": 2,
+        "visible_bounds_height": 2,
+        "visible_bounds_offset": [
+          0,
+          0.25,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root_item",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "binding": "q.item_slot_to_bone_name(c.item_slot)"
+        },
+        {
+          "name": "eat_motion",
+          "parent": "root_item",
+          "pivot": [
+            0.0,
+            3.0,
+            0.0
+          ]
+        },
+        {
+          "name": "bite_base",
+          "parent": "eat_motion",
+          "pivot": [
+            0.0,
+            1.2,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.2,
+                0.0,
+                -2.2
+              ],
+              "size": [
+                4.4,
+                2.1,
+                4.4
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bite_mid",
+          "parent": "eat_motion",
+          "pivot": [
+            0.0,
+            3.0,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.4,
+                2.0,
+                -2.4
+              ],
+              "size": [
+                4.8,
+                2.0,
+                4.8
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -1.8,
+                2.1,
+                -1.8
+              ],
+              "size": [
+                3.6,
+                1.95,
+                3.6
+              ],
+              "uv": [
+                16,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bite_tip",
+          "parent": "eat_motion",
+          "pivot": [
+            0.0,
+            4.8,
+            0.0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2.1,
+                3.9,
+                -2.1
+              ],
+              "size": [
+                4.2,
+                1.8,
+                4.2
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -0.4,
+                5.6,
+                -0.4
+              ],
+              "size": [
+                0.8,
+                1.1,
+                0.8
+              ],
+              "uv": [
+                0,
+                16
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

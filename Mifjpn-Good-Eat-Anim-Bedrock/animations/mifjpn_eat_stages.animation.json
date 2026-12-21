@@ -1,0 +1,127 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.mifjpn.eat_bite.first_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            1.8,
+            -2.5,
+            -1.6
+          ],
+          "rotation": [
+            12.0,
+            -24.0,
+            -6.0
+          ],
+          "scale": 0.8
+        },
+        "eat_motion": {
+          "position": [
+            "(q.main_hand_item_use_duration > 0.0) ? (-3.2 + math.sin(q.life_time * 420.0) * 0.22) : 0.0",
+            "(q.main_hand_item_use_duration > 0.0) ? (1.4 + math.abs(math.sin(q.life_time * 780.0)) * 1.15) : (math.sin(q.life_time * 110.0) * 0.08)",
+            "(q.main_hand_item_use_duration > 0.0) ? (-1.8 + math.cos(q.life_time * 780.0) * 0.35) : 0.0"
+          ],
+          "rotation": [
+            "(q.main_hand_item_use_duration > 0.0) ? (18.0 + math.sin(q.life_time * 780.0) * 11.0) : 0.0",
+            "(q.main_hand_item_use_duration > 0.0) ? (16.0 + math.cos(q.life_time * 390.0) * 4.5) : 0.0",
+            "(q.main_hand_item_use_duration > 0.0) ? (8.0 + math.sin(q.life_time * 520.0) * 3.5) : 0.0"
+          ]
+        },
+        "bite_tip": {
+          "scale": "((q.main_hand_item_use_duration > 0.0) && (1.0 - q.main_hand_item_use_duration / math.max(q.main_hand_item_max_duration, 1.0)) > 0.32) ? 0.0 : 1.0"
+        },
+        "bite_mid": {
+          "scale": "((q.main_hand_item_use_duration > 0.0) && (1.0 - q.main_hand_item_use_duration / math.max(q.main_hand_item_max_duration, 1.0)) > 0.66) ? 0.0 : 1.0"
+        }
+      }
+    },
+    "animation.mifjpn.eat_bite.third_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            1.2,
+            -1.4
+          ],
+          "rotation": [
+            72.0,
+            4.0,
+            0.0
+          ],
+          "scale": 0.72
+        },
+        "bite_tip": {
+          "scale": "((q.main_hand_item_use_duration > 0.0) && (1.0 - q.main_hand_item_use_duration / math.max(q.main_hand_item_max_duration, 1.0)) > 0.32) ? 0.0 : 1.0"
+        },
+        "bite_mid": {
+          "scale": "((q.main_hand_item_use_duration > 0.0) && (1.0 - q.main_hand_item_use_duration / math.max(q.main_hand_item_max_duration, 1.0)) > 0.66) ? 0.0 : 1.0"
+        }
+      }
+    },
+    "animation.mifjpn.eat_sip.first_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            1.8,
+            -2.6,
+            -1.6
+          ],
+          "rotation": [
+            10.0,
+            -22.0,
+            -4.0
+          ],
+          "scale": 0.78
+        },
+        "eat_motion": {
+          "position": [
+            "(q.main_hand_item_use_duration > 0.0) ? -3.4 : 0.0",
+            "(q.main_hand_item_use_duration > 0.0) ? (1.5 + math.sin(q.life_time * 620.0) * 0.32) : (math.sin(q.life_time * 110.0) * 0.08)",
+            "(q.main_hand_item_use_duration > 0.0) ? -2.0 : 0.0"
+          ],
+          "rotation": [
+            "(q.main_hand_item_use_duration > 0.0) ? (46.0 + (1.0 - q.main_hand_item_use_duration / math.max(q.main_hand_item_max_duration, 1.0)) * 18.0 + math.sin(q.life_time * 620.0) * 4.5) : 0.0",
+            "(q.main_hand_item_use_duration > 0.0) ? 18.0 : 0.0",
+            "0.0"
+          ]
+        },
+        "liquid_fill": {
+          "scale": [
+            "1.0",
+            "(q.main_hand_item_use_duration > 0.0) ? math.clamp(1.0 - (1.0 - q.main_hand_item_use_duration / math.max(q.main_hand_item_max_duration, 1.0)) * 0.82, 0.15, 1.0) : 1.0",
+            "1.0"
+          ]
+        }
+      }
+    },
+    "animation.mifjpn.eat_sip.third_person": {
+      "loop": true,
+      "bones": {
+        "root_item": {
+          "position": [
+            0.0,
+            1.2,
+            -1.5
+          ],
+          "rotation": [
+            70.0,
+            4.0,
+            0.0
+          ],
+          "scale": 0.7
+        },
+        "liquid_fill": {
+          "scale": [
+            "1.0",
+            "(q.main_hand_item_use_duration > 0.0) ? math.clamp(1.0 - (1.0 - q.main_hand_item_use_duration / math.max(q.main_hand_item_max_duration, 1.0)) * 0.82, 0.15, 1.0) : 1.0",
+            "1.0"
+          ]
+        }
+      }
+    }
+  }
+}

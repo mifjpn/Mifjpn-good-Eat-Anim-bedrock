@@ -1,0 +1,8 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:texture_set": {
+    "color": "eat3d_golden_apple",
+    "metalness_emissive_roughness": "eat3d_golden_apple_mer",
+    "normal": "eat3d_golden_apple_normal"
+  }
+}

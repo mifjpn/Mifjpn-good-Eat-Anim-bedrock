@@ -1,0 +1,29 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.humanoid.use_item_progress": {
+      "loop": true,
+      "bones": {
+        "rightarm": {
+          "rotation": [
+            "variable.use_item_startup_progress * -62.0 + variable.use_item_interval_progress * 13.5 * math.sin(q.life_time * 760.0)",
+            "variable.use_item_startup_progress * -24.0 + math.cos(q.life_time * 520.0) * 3.2 * variable.use_item_interval_progress",
+            "variable.use_item_startup_progress * -11.0 + math.sin(q.life_time * 380.0) * 2.5 * variable.use_item_interval_progress"
+          ],
+          "position": [
+            "variable.use_item_startup_progress * -0.65",
+            "variable.use_item_startup_progress * 0.55 + math.abs(math.sin(q.life_time * 760.0)) * 0.35 * variable.use_item_interval_progress",
+            "variable.use_item_startup_progress * -0.85"
+          ]
+        },
+        "head": {
+          "rotation": [
+            "this + variable.use_item_interval_progress * 4.2 * math.sin(q.life_time * 760.0) + variable.use_item_startup_progress * 5.0",
+            "this + variable.use_item_interval_progress * 1.6 * math.cos(q.life_time * 380.0)",
+            "this"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "minecraft:cooked_salmon",
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/entity/mifjpn_eat/eat3d_cooked_salmon",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.mifjpn.eat_bite_slab"
+      },
+      "animations": {
+        "fp_eat": "animation.mifjpn.eat_bite.first_person",
+        "tp_eat": "animation.mifjpn.eat_bite.third_person"
+      },
+      "scripts": {
+        "animate": [
+          {
+            "fp_eat": "c.is_first_person"
+          },
+          {
+            "tp_eat": "!c.is_first_person"
+          }
+        ]
+      },
+      "render_controllers": [
+        "controller.render.default"
+      ]
+    }
+  }
+}
