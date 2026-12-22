@@ -8,8 +8,6 @@
 
 Procedural **Pocket / ARM-Friendly 3-Stage Bite Disappearance, Tilting Liquid Drain & Humanoid Chewing Animation Pack (`Mifjpn-Good-Eat-Anim-Bedrock.mcpack`)** engineered from scratch for **Minecraft Bedrock & Pocket Edition 26.0+** (`min_engine_version: 1.26.0`, RenderDragon / Vibrant Visuals).
 
-外部画像や第三者モデルを使用せず、スマートフォン・タブレット等の **Pocket（ARM モバイル環境）でもテクスチャ切り替え負荷ゼロで軽快に動作する Molang ボーン縮退方式の「3段階かじり減り（断面露出）」＆「器の傾き＋液面低下（飲み干し）」アニメーション（全42品目）** と、3人称・ペーパードール連動の咀嚼モーションを `NumPy` + `Pillow` から自動合成するパック（MITライセンス）です。
-
 ---
 
 ## Key Features / 技術仕様
